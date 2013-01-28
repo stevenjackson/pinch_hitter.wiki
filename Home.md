@@ -1,1 +1,1 @@
-See [[UsingPinchHitter]] for the basic idea behind this gem.  [[UnderTheCovers]] describes the details, while [[SimpleMessage]] [[ComplexMessage]] and [[MultipleEndpoints]] describes some usage scenarios.
+See [[UsingPinchHitter]] for the basic idea behind this gem.  [[UnderTheCovers]] describes the details, while [[SimpleMessage]], [[ComplexMessage]], and [[MultipleEndpoints]] describe some usage scenarios.
