@@ -2,6 +2,8 @@ For a test run, use Pinch Hitter in place of the normal external web service.  I
 
 During setup for the test, the test runner (cucumber, rspec, mintiest, whatever), can send messages to the Pinch Hitter service to be replayed when the application calls the corresponding endpoint.
 
+[[horrible_diagram.png]]
+
 So for a simple test
 
 1.  Setup application
