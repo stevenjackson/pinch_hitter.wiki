@@ -1,4 +1,4 @@
-Pinch Hitter wraps a simple Sinatra web service.  This web service has three "methods"  store, respond, and reset.  Messages are stored as simple strings for later responses.  Based on the store endpoint used (or url parameters), the web server knows to respond to the given endpoint with the given message.  Every stored message is enqueued to support multiple messages per endpoint.  After a matching request to that endpoint (GET or POST), a message is dequeued.
+Pinch Hitter wraps a simple Sinatra web service.  This web service has three "methods":  store, respond, and reset.  Messages are stored as simple strings for later responses.  Based on the store endpoint used (or url parameters), the web server knows to respond to the given endpoint with the given message.  Every stored message is enqueued to support multiple messages per endpoint.  After a matching request to that endpoint (GET or POST), a message is dequeued.
 
  * POST payload to /store/user will be returned when a GET or POST to /user is called.
  * POST payload to /store?endpoint=user will prime the /user endpoint in the same way.
