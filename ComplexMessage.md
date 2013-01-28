@@ -30,7 +30,7 @@ xml files can also have attributes replaced using this format:
    prime '/availableSeats', :jacobs_field_available_seats, "Game@opponent" => "Houston Astros"
 ````
 
-Would change `<Game opponent="Detroit Tigers>` to `<Game opponent="Houston Astros" />`
+Would change `<Game opponent="Detroit Tigers">` to `<Game opponent="Houston Astros" />`
 
 Notes:
  * Multiple overrides can be passed in the hash
