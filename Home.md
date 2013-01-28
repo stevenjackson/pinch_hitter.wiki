@@ -1,1 +1,1 @@
-Welcome to the pinch_hitter wiki!
+See [[UsingPinchHitter]] for the basic idea behind this gem.  [[UnderTheCovers]] describes the details, while [[SimpleMessage]] [[ComplexMessage]] and [[MultipleEndpoints]] describes some usage scenarios.
