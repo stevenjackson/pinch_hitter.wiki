@@ -14,7 +14,7 @@ Create a module with a respond_to(message) method
       else
         result = 'No dogs here!'
       end
-      "<response>#{result}</response>
+      "<response>#{result}</response>"
     end 
   end
 ````
