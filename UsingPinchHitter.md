@@ -12,7 +12,7 @@ So for a simple test
   * Start Pinch Hitter
   * Connect to Pinch Hitter
   * Store an xml message at /findStuff
-     `POST http://localhost:9000/store <xml>`
+     `POST http://localhost:9000/store?endpoint=/findStuff <xml>`
 3.  Execute test
   * Connect to application service
   * Run test that will cause a request to /findStuff 
