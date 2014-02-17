@@ -8,11 +8,11 @@ Create a module with a respond_to(message) method
   module LeanDogHandler
     def respond_to(message)
       if message.include? 'Leandog'
-        result = 'Where's Otis?'
+        result = "Where's Otis?"
       elsif message.include? 'Cleveland'
-        result = 'Iggy is skateboarding'
+        result = "Iggy is skateboarding"
       else
-        result = 'No dogs here!'
+        result = "No dogs here!"
       end
       "<response>#{result}</response>"
     end 
