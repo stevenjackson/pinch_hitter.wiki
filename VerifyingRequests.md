@@ -11,11 +11,11 @@ received_messages '/make_reservation'
 
 `received_messages` here will return a String array containing the body of every request made while pinch_hitter was standing in for the external service.  Obviously this could get pretty large, so make sure to use the `reset` method liberally.
 
-If you want to verify HTTP headers, you can use the `received_requests` variant instead:
+If you want to verify HTTP headers, you can use the `request_log` variant instead:
 
 ```ruby
 # app does stuff here
-last_request = received_requests('/glossary').last
+last_request = request_log('/glossary').last
 last_request.body => ''
 last_request.headers => '{
 "GATEWAY_INTERFACE"=>"CGI/1.1", 
