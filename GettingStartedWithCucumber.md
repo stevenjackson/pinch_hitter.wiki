@@ -38,3 +38,16 @@ When /^I make a reservation$/ do
   @response = app.post '/car_rental', '{"reservation": "yes"}'
 end
 ```
+
+## STOP THE LOG MESSAGES!
+
+Yeah, I hear you.  Try this instead when starting pinch_hitter:
+```ruby
+class MockWebService
+  include PinchHitter
+
+  def initialize(host, port)
+    self.silence_console
+    self.start_service host, port
+    ...
+```
